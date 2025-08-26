@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Actualités Collège Camille Guérin</title>
+    <link>https://www.college-camilleguerin-stmeen.ac-rennes.fr/</link>
+    <description>Suivi des dernières actualités du Collège Camille Guérin</description>
+    <language>fr-fr</language>
+
+    <item>
+      <title>Semaine de la découverte des métiers</title>
+      <link>https://www.college-camilleguerin-stmeen.ac-rennes.fr/</link>
+      <description>Événement sur la découverte des métiers au collège.</description>
+    </item>
+    
+    <item>
+      <title>« Echec et mat »</title>
+      <link>https://www.college-camilleguerin-stmeen.ac-rennes.fr/</link>
+      <description>Article concernant le projet « Echec et mat ».</description>
+    </item>
+
+    <item>
+      <title>Fermeture de la section sportive à la rentrée 2025</title>
+      <link>https://www.college-camilleguerin-stmeen.ac-rennes.fr/</link>
+      <description>Annonce de la fermeture de la section sportive.</description>
+    </item>
+
+    <!-- Ajoutez ici d’autres actualités présentes sur la page -->
+
+  </channel>
+</rss>
+
